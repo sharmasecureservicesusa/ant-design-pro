@@ -1,11 +1,6 @@
 name: Preview Deploy
 
-on:
-  workflow_run:
-    workflows: ['Preview Build']
-    types:
-      - completed
-
+on: workflow_dispatch
 jobs:
   success:
     runs-on: ubuntu-latest
