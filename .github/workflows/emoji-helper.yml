@@ -1,9 +1,6 @@
 name: Emoji Helper
 
-on:
-  release:
-    types: [published]
-
+on: workflow_dispatch
 jobs:
   emoji:
     runs-on: ubuntu-latest
