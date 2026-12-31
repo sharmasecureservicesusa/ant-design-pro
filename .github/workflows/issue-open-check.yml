@@ -1,9 +1,6 @@
 name: Issue Open Check
 
-on:
-  issues:
-    types: [opened, edited]
-
+on: workflow_dispatch
 jobs:
   check-issue:
     runs-on: ubuntu-latest
